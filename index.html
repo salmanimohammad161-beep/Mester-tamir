@@ -4,156 +4,402 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="مستر تعمیرات، تعمیر یخچال و لباسشویی در دامغان">
-<title>مستر تعمیرات | تعمیر یخچال و لباسشویی</title>
+<meta name="theme-color" content="#087fc5">
+<meta name="description" content="مستر تعمیرات، خدمات تخصصی تعمیر یخچال و ماشین لباسشویی در دامغان و شهرهای استان سمنان، با مدیریت سلمانی.">
+<title>مستر تعمیرات | تعمیر یخچال و لباسشویی در دامغان</title>
+
 <style>
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{
- margin:0;
- font-family:Tahoma,Arial,sans-serif;
- background:#f4f8fc;
- color:#18324b;
- line-height:2;
+font-family:Tahoma,Arial,sans-serif;
+background:#f5faff;
+color:#19334a;
+line-height:2;
 }
+a{text-decoration:none}
+:root{
+--blue:#087fc5;
+--dark:#123b5b;
+--light:#e9f6ff;
+--white:#fff;
+--green:#159b65;
+}
+.container{width:92%;max-width:1100px;margin:auto}
+
+/* Header */
 header{
- background:#fff;
- padding:18px 15px;
- display:flex;
- align-items:center;
- justify-content:space-between;
- box-shadow:0 2px 12px #0001;
+background:#fff;
+box-shadow:0 3px 18px #17486b12;
+position:sticky;top:0;z-index:100;
 }
-.logo{font-size:22px;font-weight:bold;color:#0876c9}
-.logo span{color:#18324b}
+.nav{
+display:flex;align-items:center;
+justify-content:space-between;
+padding:14px 0;gap:10px;
+}
+.logo{font-size:23px;font-weight:bold;color:var(--blue)}
+.logo span{color:var(--dark)}
+.menu{display:flex;gap:22px;align-items:center}
+.menu a{color:#40576a;font-size:13px}
+.menu a:hover{color:var(--blue)}
 .call{
- background:#0876c9;
- color:white;
- text-decoration:none;
- padding:9px 15px;
- border-radius:10px;
- font-size:14px;
+background:var(--blue);color:white;
+padding:9px 16px;border-radius:10px;
+font-size:13px;font-weight:bold;
 }
+
+/* Hero */
 .hero{
- background:linear-gradient(135deg,#07549a,#168cdb);
- color:white;
- text-align:center;
- padding:55px 18px;
+background:linear-gradient(120deg,#e6f5ff,#c8eaff);
+padding:65px 0;
+overflow:hidden;
 }
-.hero h1{font-size:29px;margin:0 0 12px}
-.hero p{font-size:16px}
-.hero-buttons{margin-top:25px}
+.hero-content{
+display:grid;
+grid-template-columns:1.1fr .9fr;
+align-items:center;gap:25px;
+}
+.tag{
+display:inline-block;
+background:white;color:var(--blue);
+padding:5px 13px;border-radius:30px;
+font-size:12px;margin-bottom:15px;
+}
+.hero h1{font-size:35px;color:var(--dark);line-height:1.7}
+.hero h1 span{color:var(--blue)}
+.hero p{color:#506b80;font-size:15px;margin:12px 0}
+.hero-image{
+background:#fff;border-radius:25px;
+padding:15px;box-shadow:0 15px 35px #087fc51c;
+}
+.hero-image img{
+width:100%;height:270px;object-fit:cover;
+border-radius:17px;display:block;
+}
+.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .btn{
- display:inline-block;
- text-decoration:none;
- padding:11px 20px;
- border-radius:9px;
- margin:5px;
- font-weight:bold;
+display:inline-block;padding:11px 20px;
+border-radius:10px;font-size:14px;
+font-weight:bold;text-align:center;
 }
-.white{background:white;color:#0869b5}
-.green{background:#168b58;color:white}
-.container{max-width:850px;margin:auto;padding:25px 16px}
-.section-title{
- text-align:center;
- color:#086bb6;
- font-size:23px;
- margin-bottom:20px;
+.primary{background:var(--blue);color:white}
+.secondary{background:white;color:var(--blue)}
+.whatsapp{background:var(--green);color:white}
+
+/* General sections */
+section{padding:55px 0}
+.section-heading{text-align:center;margin-bottom:30px}
+.section-heading h2{font-size:25px;color:var(--dark)}
+.section-heading p{font-size:13px;color:#71869a;margin-top:7px}
+
+/* Services */
+.services{
+display:grid;grid-template-columns:repeat(2,1fr);
+gap:20px;
 }
-.cards{
- display:grid;
- grid-template-columns:repeat(2,1fr);
- gap:14px;
+.service{
+background:white;border-radius:18px;
+overflow:hidden;
+box-shadow:0 5px 22px #164b7010;
 }
-.card{
- background:white;
- border-radius:14px;
- padding:20px 12px;
- text-align:center;
- box-shadow:0 3px 14px #0000000c;
+.service img{
+width:100%;height:190px;object-fit:cover;display:block;
 }
-.card .icon{font-size:40px}
-.card h3{color:#0876c9;margin:5px}
-.card p{font-size:14px;color:#526579}
-.about,.contact{
- background:white;
- border-radius:14px;
- padding:22px;
- margin-top:20px;
+.service-body{padding:19px}
+.service h3{color:var(--blue);font-size:19px}
+.service p{font-size:13px;color:#65798b;margin:8px 0 14px}
+.service a{color:var(--blue);font-weight:bold;font-size:13px}
+
+/* About */
+.about{
+background:white;border-radius:20px;
+padding:27px;box-shadow:0 5px 22px #164b7010;
 }
-.contact p{font-size:15px}
+.about h2{color:var(--blue);font-size:22px;margin-bottom:10px}
+.about p{font-size:14px;color:#586f82}
+
+/* Features */
+.features{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+.feature{
+background:white;border-radius:15px;
+padding:20px 12px;text-align:center;
+}
+.feature .icon{font-size:32px}
+.feature h3{font-size:15px;color:var(--dark);margin:7px 0}
+.feature p{font-size:12px;color:#708397}
+
+/* Areas */
+.areas{
+background:#e9f6ff;border-radius:20px;
+padding:28px;text-align:center;
+}
+.area-list{
+display:flex;justify-content:center;
+gap:10px;flex-wrap:wrap;margin-top:18px;
+}
+.area-list span{
+background:white;color:var(--blue);
+padding:7px 14px;border-radius:30px;
+font-size:13px;
+}
+
+/* Steps */
+.steps{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+.step{
+background:white;border-radius:15px;
+padding:20px;text-align:center;
+}
+.step strong{
+background:#e4f4ff;color:var(--blue);
+width:40px;height:40px;display:inline-flex;
+align-items:center;justify-content:center;
+border-radius:50%;font-size:18px;
+}
+.step h3{font-size:15px;color:var(--dark);margin:8px 0}
+.step p{font-size:12px;color:#708397}
+
+/* FAQ */
+.faq-item{
+background:white;border-radius:12px;
+padding:16px;margin-bottom:10px;
+}
+.faq-item h3{font-size:14px;color:var(--blue)}
+.faq-item p{font-size:13px;color:#64798b;margin-top:5px}
+
+/* Contact */
+.contact{
+background:linear-gradient(130deg,#087fc5,#07558d);
+border-radius:20px;padding:30px;
+color:white;
+}
+.contact h2{font-size:23px;margin-bottom:12px}
+.contact p{font-size:14px;margin:7px 0}
+.contact .btn{margin-top:17px}
+
+/* Footer */
 footer{
- background:#123c60;
- color:white;
- text-align:center;
- padding:20px;
- font-size:13px;
+background:#123b5b;color:white;
+text-align:center;padding:25px 12px;
+font-size:13px;
 }
-@media(max-width:380px){
- .hero h1{font-size:24px}
- .cards{grid-template-columns:1fr}
+footer p{margin:5px}
+
+/* Mobile */
+@media(max-width:700px){
+.menu{display:none}
+.hero{padding:40px 0}
+.hero-content{grid-template-columns:1fr}
+.hero h1{font-size:28px}
+.hero-image img{height:220px}
+.services{grid-template-columns:1fr}
+.features{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr}
+.section-heading h2{font-size:22px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <div class="logo">مستر <span>تعمیرات</span></div>
- <a class="call" href="tel:09193315729">تماس با ما</a>
+<div class="container nav">
+<div class="logo">مستر <span>تعمیرات</span></div>
+<nav class="menu">
+<a href="#home">خانه</a>
+<a href="#services">خدمات</a>
+<a href="#about">درباره ما</a>
+<a href="#contact">تماس با ما</a>
+</nav>
+<a class="call" href="tel:09193315729">تماس فوری</a>
+</div>
 </header>
 
-<section class="hero">
- <h1>مستر تعمیرات</h1>
- <p>تعمیر تخصصی یخچال و لباسشویی در دامغان</p>
- <p>کیفیت در تعمیر، اعتماد در خدمات</p>
- <div class="hero-buttons">
-  <a class="btn white" href="tel:09193315729">تماس مستقیم</a>
-  <a class="btn green" href="https://wa.me/989193315729">ارتباط در واتساپ</a>
- </div>
+<!-- Main -->
+<div class="hero" id="home">
+<div class="container hero-content">
+<div>
+<span class="tag">خدمات تعمیرات لوازم خانگی</span>
+<h1>مستر تعمیرات<br><span>تخصص در تعمیر، اعتماد در خدمات</span></h1>
+<p>
+تعمیر تخصصی یخچال و ماشین لباسشویی در دامغان
+و شهرهای استان سمنان
+</p>
+<div class="buttons">
+<a class="btn primary" href="tel:09193315729">تماس با ما</a>
+<a class="btn whatsapp" href="https://wa.me/989193315729">پیام در واتساپ</a>
+</div>
+</div>
+
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=900&q=85" alt="یخچال خانگی">
+</div>
+</div>
+</div>
+
+<!-- Services -->
+<section id="services">
+<div class="container">
+<div class="section-heading">
+<h2>خدمات تخصصی ما</h2>
+<p>ارائه خدمات تعمیر و عیب‌یابی لوازم خانگی</p>
+</div>
+
+<div class="services">
+<div class="service">
+<img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=800&q=85" alt="تعمیر یخچال">
+<div class="service-body">
+<h3>تعمیر یخچال و فریزر</h3>
+<p>عیب‌یابی و تعمیر انواع یخچال و فریزر خانگی، بررسی مشکلات سرمایش و عملکرد دستگاه.</p>
+<a href="tel:09193315729">درخواست تعمیر ←</a>
+</div>
+</div>
+
+<div class="service">
+<img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=800&q=85" alt="ماشین لباسشویی">
+<div class="service-body">
+<h3>تعمیر ماشین لباسشویی</h3>
+<p>بررسی و تعمیر مشکلات شستشو، تخلیه آب، چرخش دیگ و عملکرد ماشین لباسشویی.</p>
+<a href="tel:09193315729">درخواست تعمیر ←</a>
+</div>
+</div>
+</div>
+</div>
 </section>
 
-<main class="container">
-
-<h2 class="section-title">خدمات ما</h2>
-
-<div class="cards">
- <div class="card">
-  <div class="icon">❄️</div>
-  <h3>تعمیر یخچال</h3>
-  <p>عیب‌یابی و تعمیر انواع یخچال و فریزر</p>
- </div>
-
- <div class="card">
-  <div class="icon">🧺</div>
-  <h3>تعمیر لباسشویی</h3>
-  <p>عیب‌یابی و تعمیر انواع ماشین لباسشویی</p>
- </div>
-</div>
-
+<!-- About -->
+<section id="about">
+<div class="container">
 <div class="about">
- <h2 class="section-title">درباره مستر تعمیرات</h2>
- <p>
- مستر تعمیرات با مدیریت سلمانی، ارائه‌دهنده خدمات تعمیر یخچال و ماشین لباسشویی در شهر دامغان است.
- هدف ما ارائه خدمات مناسب و جلب رضایت مشتریان است.
- </p>
+<h2>درباره مستر تعمیرات</h2>
+<p>
+مستر تعمیرات با مدیریت سلمانی، ارائه‌دهنده خدمات تخصصی تعمیر یخچال و ماشین لباسشویی است.
+هدف ما ارائه خدمات مناسب، عیب‌یابی دقیق و جلب رضایت مشتریان است.
+ما در دامغان فعالیت داریم و محدوده خدمات خود را به شهرهای استان سمنان نیز گسترش می‌دهیم.
+</p>
 </div>
+</div>
+</section>
 
+<!-- Features -->
+<section>
+<div class="container">
+<div class="section-heading">
+<h2>چرا مستر تعمیرات؟</h2>
+<p>توجه به کیفیت خدمات و اعتماد مشتری</p>
+</div>
+<div class="features">
+<div class="feature">
+<div class="icon">🔧</div>
+<h3>تخصص در تعمیر</h3>
+<p>تمرکز بر تعمیر یخچال و لباسشویی</p>
+</div>
+<div class="feature">
+<div class="icon">📞</div>
+<h3>ارتباط مستقیم</h3>
+<p>امکان تماس مستقیم با تعمیرکار</p>
+</div>
+<div class="feature">
+<div class="icon">📍</div>
+<h3>خدمات منطقه‌ای</h3>
+<p>دامغان و شهرهای استان سمنان</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Areas -->
+<section>
+<div class="container">
+<div class="areas">
+<h2>محدوده ارائه خدمات</h2>
+<p>دامغان و شهرهای استان سمنان</p>
+<div class="area-list">
+<span>دامغان</span>
+<span>سمنان</span>
+<span>شاهرود</span>
+<span>گرمسار</span>
+<span>مهدی‌شهر</span>
+<span>شهرهای اطراف</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Steps -->
+<section>
+<div class="container">
+<div class="section-heading">
+<h2>نحوه دریافت خدمات</h2>
+<p>برای درخواست تعمیر فقط سه مرحله ساده</p>
+</div>
+<div class="steps">
+<div class="step">
+<strong>۱</strong>
+<h3>تماس با ما</h3>
+<p>با شماره مستر تعمیرات تماس بگیرید.</p>
+</div>
+<div class="step">
+<strong>۲</strong>
+<h3>شرح مشکل دستگاه</h3>
+<p>نوع دستگاه و مشکل آن را توضیح دهید.</p>
+</div>
+<div class="step">
+<strong>۳</strong>
+<h3>هماهنگی تعمیر</h3>
+<p>برای بررسی و انجام خدمات هماهنگ کنید.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section>
+<div class="container">
+<div class="section-heading">
+<h2>سؤالات متداول</h2>
+</div>
+<div class="faq-item">
+<h3>آیا مستر تعمیرات فقط در دامغان فعالیت دارد؟</h3>
+<p>خدمات ما در دامغان و شهرهای استان سمنان ارائه می‌شود. برای هماهنگی شهر محل سکونت تماس بگیرید.</p>
+</div>
+<div class="faq-item">
+<h3>چه دستگاه‌هایی تعمیر می‌شوند؟</h3>
+<p>خدمات ما شامل تعمیر یخچال، فریزر و ماشین لباسشویی است.</p>
+</div>
+<div class="faq-item">
+<h3>چگونه درخواست تعمیر ثبت کنیم؟</h3>
+<p>از طریق تماس تلفنی یا پیام واتساپ با ما ارتباط برقرار کنید.</p>
+</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<div class="container">
 <div class="contact">
- <h2 class="section-title">تماس با ما</h2>
- <p>📞 شماره تماس: ۰۹۱۹۳۳۱۵۷۲۹</p>
- <p>👤 مدیریت: سلمانی</p>
- <p>📍 آدرس: دامغان، شهرک گلستان، بلوار نسترن، کوچه نبش فروشگاه شجاعی</p>
- <div style="text-align:center">
-  <a class="btn white" href="tel:09193315729">تماس با تعمیرکار</a>
-  <a class="btn green" href="https://wa.me/989193315729">ارسال پیام واتساپ</a>
- </div>
+<h2>با مستر تعمیرات در ارتباط باشید</h2>
+<p>👤 مدیریت: سلمانی</p>
+<p>📞 تلفن: ۰۹۱۹۳۳۱۵۷۲۹</p>
+<p>📍 آدرس: دامغان، شهرک گلستان، بلوار نسترن، کوچه نبش فروشگاه شجاعی</p>
+<div class="buttons">
+<a class="btn secondary" href="tel:09193315729">تماس مستقیم</a>
+<a class="btn whatsapp" href="https://wa.me/989193315729">ارسال پیام واتساپ</a>
 </div>
-
-</main>
+</div>
+</div>
+</section>
 
 <footer>
- مستر تعمیرات | با مدیریت سلمانی
- <br>
- تمامی حقوق محفوظ است.
+<p><strong>مستر تعمیرات</strong> | با مدیریت سلمانی</p>
+<p>تعمیر تخصصی یخچال و ماشین لباسشویی</p>
+<p>© تمامی حقوق محفوظ است.</p>
 </footer>
 
 </body>
